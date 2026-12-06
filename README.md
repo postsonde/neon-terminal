@@ -146,6 +146,12 @@ OPTIONS:
 
 ---
 
+## 📢 Shoutout 🤙
+
+* 👉 [hartan](https://github.com/har7an/) for inspiration
+
+---
+
 ## 📄 License
 
 * [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  **🄯** ![All Lights Returned](https://img.shields.io/badge/All%20Lights%20Returned-D4AF37) **©** [postsonde](https://postsonde.github.io)·
