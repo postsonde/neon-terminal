@@ -10,8 +10,7 @@
 
 ![Menu Demo](neon-terminal-suite.gif)
 
-> ![Farbpalette](https://img.shields.io/badge/🎨-256_Colors-FF79C6?style=flat&labelColor=282A36) ❯ ![Lila](https://img.shields.io/badge/%20-%20-BD93F9) ⚡ ![Grün](https://img.shields.io/badge/%20-%20-50FA7B) λ ![Pink](https://img.shields.io/badge/%20-%20-FF79C6) ➜ ![Gelb](https://img.shields.io/badge/%20-%20-F1FA8C) $ ![Blau](https://img.shields.io/badge/%20-%20-8BE9FD) ▶
-crispy candy man pages, info, etc 
+> ![Farbpalette](https://img.shields.io/badge/🎨-256_Colors-FF79C6?style=flat&labelColor=282A36) ❯ ![Lila](https://img.shields.io/badge/%20-%20-BD93F9) ⚡ ![Grün](https://img.shields.io/badge/%20-%20-50FA7B) λ ![Pink](https://img.shields.io/badge/%20-%20-FF79C6) ➜ ![Gelb](https://img.shields.io/badge/%20-%20-F1FA8C) $ ![Blau](https://img.shields.io/badge/%20-%20-8BE9FD) ▶ `man` pages, `info`, etc 
 
 ![Manpage Preview](manpage.gif)
 
